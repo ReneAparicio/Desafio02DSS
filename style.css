@@ -1,0 +1,321 @@
+/* ============================================ */
+/* ESTILOS GENERALES - Se aplican a todo el sitio */
+/* ============================================ */
+
+/* Estilo para todo el cuerpo de la pagina */
+body {
+    font-family: Arial, Helvetica, sans-serif;  /* Tipo de letra */
+    margin: 0;                                   /* Sin margenes */
+    padding: 0;                                  /* Sin relleno */
+    background: #f0f2f5;                        /* Color de fondo gris claro */
+}
+
+/* ============================================ */
+/* DASHBOARD - La pagina principal despues del login */
+/* ============================================ */
+
+/* Contenedor principal del dashboard */
+.dashboard {
+    max-width: 1200px;          /* Ancho maximo */
+    margin: 20px auto;          /* Centrado horizontal */
+    padding: 20px;              /* Espacio interno */
+    background: white;          /* Fondo blanco */
+    border-radius: 10px;        /* Bordes redondeados */
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);  /* Sombra suave */
+}
+
+/* Barra superior donde va la info del usuario */
+.top-bar {
+    display: flex;              /* Usa flexbox para alinear */
+    justify-content: flex-end;  /* Manda el contenido a la derecha */
+    margin-bottom: 15px;        /* Separacion con lo que sigue */
+}
+
+/* Tarjeta con la informacion del usuario */
+.user-info {
+    text-align: right;          /* Texto alineado a la derecha */
+    background: #f8f9fa;       /* Fondo gris muy claro */
+    padding: 10px 20px;         /* Espacio interno */
+    border-radius: 8px;         /* Bordes redondeados */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1); /* Sombra ligera */
+}
+
+/* Cada linea de texto dentro de user-info */
+.user-info p {
+    margin: 3px 0;              /* Margen pequeño */
+    font-size: 14px;            /* Tamaño de letra */
+}
+
+/* El nombre del usuario en negrita y color verde */
+.user-info strong {
+    color: #006d52;             /* Color verde esmeralda */
+}
+
+/* Enlace de cerrar sesion */
+.logout {
+    color: red;                 /* Color rojo */
+    text-decoration: none;      /* Sin subrayado */
+    font-size: 13px;            /* Letra pequeña */
+}
+
+/* Cuando pasas el mouse por cerrar sesion */
+.logout:hover {
+    text-decoration: underline; /* Aparece subrayado */
+}
+
+/* ============================================ */
+/* BANNER PRINCIPAL - Imagen de El Salvador */
+/* ============================================ */
+
+/* Contenedor del banner */
+.banner-principal {
+    position: relative;         /* Para posicionar texto encima */
+    width: 100%;                /* Ocupa todo el ancho */
+    margin-bottom: 30px;        /* Separacion inferior */
+    border-radius: 12px;        /* Bordes redondeados */
+    overflow: hidden;           /* Esconde lo que se salga */
+}
+
+/* La imagen del banner */
+.banner-imagen {
+    width: 100%;                /* Ocupa todo el ancho */
+    height: auto;               /* Altura automatica (mantiene proporcion) */
+    display: block;             /* Elimina espacio extra debajo */
+    border-radius: 12px;        /* Bordes redondeados */
+}
+
+/* ============================================ */
+/* GALERIA DE FOTOS */
+/* ============================================ */
+
+/* Titulo de la galeria */
+.galeria h2 {
+    margin-bottom: 20px;        /* Separacion inferior */
+    color: #333;                /* Color gris oscuro */
+}
+
+/* Grid que organiza las fotos en columnas */
+.fotos-grid {
+    display: grid;                              /* Usa CSS Grid */
+    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr)); /* Columnas responsivas */
+    gap: 25px;                                  /* Espacio entre fotos */
+}
+
+/* Cada tarjeta de foto */
+.foto-card {
+    background: #f9f9f9;        /* Fondo gris clarito */
+    border-radius: 10px;         /* Bordes redondeados */
+    overflow: hidden;            /* Esconde lo que se sale */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Sombra */
+}
+
+/* Imagen dentro de la tarjeta */
+.foto-card img {
+    width: 100%;                /* Ocupa todo el ancho */
+    height: 300px;              /* Altura fija */
+    object-fit: cover;          /* La imagen se recorta para llenar sin deformarse */
+}
+
+/* Contenedor de la informacion de la foto */
+.foto-info {
+    padding: 15px;              /* Espacio interno */
+}
+
+/* Titulo de la foto */
+.foto-info h3 {
+    margin: 0 0 10px 0;         /* Margen abajo */
+    color: #333;                /* Color gris oscuro */
+}
+
+/* Descripcion de la foto */
+.foto-info p {
+    color: #666;                /* Color gris */
+    margin-bottom: 15px;        /* Separacion inferior */
+}
+
+/* ============================================ */
+/* COMENTARIOS */
+/* ============================================ */
+
+/* Seccion de comentarios */
+.comentarios {
+    margin-top: 15px;           /* Separacion superior */
+    border-top: 1px solid #ddd; /* Linea separadora */
+    padding-top: 10px;          /* Espacio interno arriba */
+}
+
+/* Titulo de comentarios */
+.comentarios h4 {
+    margin: 10px 0;             /* Margen arriba y abajo */
+}
+
+/* Cada comentario individual */
+.comentario {
+    background: white;          /* Fondo blanco */
+    padding: 10px;              /* Espacio interno */
+    margin: 10px 0;             /* Margen arriba y abajo */
+    border-radius: 5px;         /* Bordes redondeados */
+    border-left: 3px solid #006d52; /* Linea verde a la izquierda */
+}
+
+/* Nombre de quien comento */
+.comentario strong {
+    color: #006d52;             /* Color verde */
+}
+
+/* Fecha del comentario */
+.comentario small {
+    color: #999;                /* Color gris */
+    font-size: 11px;            /* Letra pequeña */
+    display: block;             /* Salta a la siguiente linea */
+}
+
+/* Texto del comentario */
+.comentario p {
+    margin: 5px 0 0 0;          /* Margen arriba */
+    color: #333;                /* Color gris oscuro */
+}
+
+/* Formulario para escribir comentarios */
+.form-comentario {
+    margin-top: 15px;           /* Separacion superior */
+}
+
+/* Textarea donde se escribe el comentario */
+.form-comentario textarea {
+    width: 100%;                /* Ocupa todo el ancho */
+    padding: 10px;              /* Espacio interno */
+    border: 1px solid #ddd;     /* Borde gris */
+    border-radius: 5px;         /* Bordes redondeados */
+    resize: vertical;           /* Se puede redimensionar verticalmente */
+    font-family: Arial;         /* Misma fuente */
+    box-sizing: border-box;     /* Incluye padding en el ancho */
+}
+
+/* Boton de enviar comentario */
+.form-comentario button {
+    margin-top: 8px;            /* Separacion superior */
+    background: #006d52;        /* Fondo verde */
+    color: white;               /* Texto blanco */
+    border: none;               /* Sin borde */
+    padding: 8px 15px;          /* Espacio interno */
+    border-radius: 5px;         /* Bordes redondeados */
+    cursor: pointer;            /* Manita al pasar el mouse */
+}
+
+/* Boton de comentario al pasar el mouse */
+.form-comentario button:hover {
+    background: #003d2e;        /* Verde mas oscuro */
+}
+
+/* ============================================ */
+/* LOGIN Y REGISTRO - Formularios */
+/* ============================================ */
+
+/* Contenedor de los formularios (login y registro) */
+.container {
+    max-width: 450px;           /* Ancho maximo */
+    margin: 50px auto;          /* Centrado */
+    padding: 30px;              /* Espacio interno */
+    background: white;          /* Fondo blanco */
+    border-radius: 10px;        /* Bordes redondeados */
+    box-shadow: 0 0 15px rgba(0,0,0,0.1); /* Sombra */
+    text-align: center;         /* Texto centrado */
+}
+
+/* Campos de formulario y botones genericos */
+form input, form button {
+    width: 100%;                /* Ocupa todo el ancho */
+    padding: 12px;              /* Espacio interno */
+    margin: 8px 0;              /* Margen arriba y abajo */
+    border: 1px solid #ddd;     /* Borde gris */
+    border-radius: 5px;         /* Bordes redondeados */
+    box-sizing: border-box;     /* Incluye padding en ancho */
+}
+
+/* Botones genericos */
+form button, .btn {
+    background: #006d52;        /* Fondo verde */
+    color: white;               /* Texto blanco */
+    border: none;               /* Sin borde */
+    cursor: pointer;            /* Manita */
+    font-size: 16px;            /* Tamaño de letra */
+    padding: 12px 20px;         /* Espacio interno */
+    border-radius: 5px;         /* Bordes redondeados */
+    text-decoration: none;      /* Sin subrayado */
+    display: inline-block;      /* Permite padding */
+}
+
+/* Botones al pasar el mouse */
+form button:hover, .btn:hover {
+    background: #003d2e;        /* Verde mas oscuro */
+}
+
+/* Mensaje de error (rojo) */
+.error {
+    color: red;                 /* Texto rojo */
+    background: #ffe6e6;        /* Fondo rojo clarito */
+    padding: 10px;              /* Espacio interno */
+    border-radius: 5px;         /* Bordes redondeados */
+}
+
+/* Mensaje de exito (verde) */
+.exito {
+    color: green;               /* Texto verde */
+    background: #e6ffe6;        /* Fondo verde clarito */
+    padding: 10px;              /* Espacio interno */
+    border-radius: 5px;         /* Bordes redondeados */
+}
+
+/* Contenedor de botones (para index) */
+.botones {
+    display: flex;              /* Flexbox */
+    gap: 15px;                  /* Espacio entre botones */
+    justify-content: center;    /* Centrados */
+    margin-top: 20px;           /* Separacion superior */
+}
+
+/* ============================================ */
+/* FONDO CON IMAGEN PARA LOGIN Y REGISTRO */
+/* ============================================ */
+
+/* Fondo con imagen para login y registro */
+.login-body {
+    background-image: url('imagenes/login.jpg'); /* Imagen de fondo */
+    background-size: cover;                     /* La imagen cubre toda la pantalla */
+    background-position: center;                /* Centrada */
+    background-repeat: no-repeat;               /* No se repite */
+    background-attachment: fixed;               /* Fija al hacer scroll */
+    position: relative;                         /* Para el pseudo-elemento */
+    min-height: 100vh;                          /* Altura minima toda la pantalla */
+}
+
+/* Capa oscura encima de la imagen */
+.login-body::before {
+    content: "";                    /* Necesario para pseudo-elementos */
+    position: fixed;                /* Fijo en la pantalla */
+    top: 0;                         /* Empieza arriba */
+    left: 0;                        /* Empieza izquierda */
+    width: 100%;                    /* Ancho completo */
+    height: 100%;                   /* Alto completo */
+    background: rgba(0, 0, 0, 0.65); /* Negro con 65% opacidad */
+    z-index: 0;                     /* Detras del contenido */
+}
+
+/* Contenedor que centra el formulario sobre la capa oscura */
+.login-container {
+    position: relative;             /* Para el z-index */
+    z-index: 1;                     /* Encima de la capa oscura */
+    display: flex;                  /* Flexbox */
+    justify-content: center;        /* Centrado horizontal */
+    align-items: center;            /* Centrado vertical */
+    min-height: 100vh;              /* Altura minima toda la pantalla */
+    padding: 20px;                  /* Espacio en bordes */
+}
+
+/* Tarjeta blanca del formulario (login y registro) */
+.login-box {
+    background: rgba(255, 255, 255, 0.95); /* Blanco con 95% opacidad */
+    backdrop-filter: blur(2px);            /* Efecto de desenfoque */
+    margin: 0;                              /* Sin margen */
+}
